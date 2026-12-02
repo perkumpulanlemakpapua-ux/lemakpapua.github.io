@@ -308,6 +308,295 @@ nav a:hover {
     padding: 45px 6%;
   }
 }
+/* ===== PENYEMPURNAAN DESAIN LEMAK PAPUA ===== */
+
+body {
+    background: #f4f8fa;
+    color: #263746;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    background: #ffffff;
+    padding: 22px 5%;
+    border-bottom: 4px solid #25834b;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+}
+
+.brand {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.brand img {
+    width: 95px;
+    height: 95px;
+    object-fit: contain;
+}
+
+.brand h2 {
+    color: #075985;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.brand p {
+    color: #25834b;
+    font-size: 15px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+nav a {
+    color: #075985;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 16px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #e8f3ed;
+    color: #176638;
+}
+
+.hero {
+    padding: 100px 7%;
+    background: linear-gradient(120deg, #073b5c, #087b65);
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.hero p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+section {
+    padding: 65px 7%;
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+}
+
+h2 {
+    color: #075985;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    border-top: 4px solid #25834b;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.card h3 {
+    color: #075985;
+    margin-bottom: 12px;
+}
+
+.card p {
+    line-height: 1.7;
+}
+
+.documentary {
+    background: linear-gradient(135deg, #073b5c, #087b65);
+    color: white;
+}
+
+.documentary h2,
+.documentary h3 {
+    color: white;
+}
+
+.contact {
+    background: #eaf3f5;
+    border-radius: 12px;
+}
+
+img {
+    max-width: 100%;
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 18px 4%;
+    }
+
+    .brand img {
+        width: 75px;
+        height: 75px;
+    }
+
+    .brand h2 {
+        font-size: 23px;
+    }
+
+    nav {
+        gap: 5px;
+    }
+
+    nav a {
+        padding: 8px 10px;
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 65px 6%;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+}
+/* ===== FOTO UTAMA BERANDA LEMAK ===== */
+
+.hero.hero-modern {
+    background: linear-gradient(130deg, #063b56, #087b65);
+    color: white;
+    padding: 85px 6%;
+    text-align: left;
+    overflow: hidden;
+}
+
+.hero-inner {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.hero-copy {
+    max-width: 580px;
+}
+
+.hero-eyebrow {
+    display: inline-block;
+    color: #c5ead5;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero-copy h1 {
+    color: white;
+    font-size: clamp(30px, 4vw, 46px);
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.hero-copy p {
+    color: #f0f7f5;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 18px;
+    margin-top: 28px;
+}
+
+.hero-actions .button {
+    margin-top: 0;
+}
+
+.hero-secondary {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.hero-visual {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    align-items: center;
+}
+
+.hero-photo {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.22);
+}
+
+.hero-photo-secondary {
+    margin-top: 35px;
+}
+
+@media (max-width: 900px) {
+    .hero-inner {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .hero-copy {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 560px) {
+    .hero.hero-modern {
+        padding: 55px 6%;
+    }
+
+    .hero-visual {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .hero-photo-secondary {
+        margin-top: 0;
+    }
+
+    .hero-copy h1 {
+        font-size: 31px;
+    }
+}
 </style>
 </head>
 
@@ -332,19 +621,56 @@ nav a:hover {
     </nav>
 </header>
 
-<div class="hero" id="beranda">
-    <h1>Air untuk Kehidupan,<br>Alam untuk Masa Depan</h1>
+<div class="hero hero-modern" id="beranda">
 
-    <p>
-        Perkumpulan Lembaga Air Kehidupan (LEMAK ) Papua
+  <div class="hero-inner">
+
+    <div class="hero-copy">
+
+      <span class="hero-eyebrow">
+        PERKUMPULAN LEMBAGA AIR KEHIDUPAN PAPUA
+      </span>
+
+      <h1>
+        Air untuk Kehidupan,<br>
+        Alam untuk Masa Depan
+      </h1>
+
+      <p>
+        Perkumpulan Lembaga Air Kehidupan (LEMAK) Papua
         mendorong masyarakat yang peduli, berdaya, dan mandiri
-        dalam pengelolaan sumber daya alam secara adil
-        dan berkelanjutan.
-    </p>
+        dalam pengelolaan sumber daya alam secara adil dan berkelanjutan.
+      </p>
 
-    <a class="button" href="#profil">Mengenal LEMAK Papua</a>
+      <div class="hero-actions">
+        <a class="button" href="#profil">
+          Mengenal LEMAK Papua
+        </a>
+
+        <a class="hero-secondary" href="#kegiatan">
+          Lihat Kegiatan →
+        </a>
+      </div>
+
+    </div>
+
+    <div class="hero-visual">
+
+      <img
+        class="hero-photo hero-photo-main"
+        src="Hero-Lemak%201.jpg"
+        alt="Kebersamaan masyarakat dalam kegiatan pelayanan air bersih LEMAK Papua">
+
+      <img
+        class="hero-photo hero-photo-secondary"
+        src="Hero-Lemak%202.jpg"
+        alt="Masyarakat memanfaatkan sarana air bersih hasil kegiatan LEMAK Papua">
+
+    </div>
+
+  </div>
+
 </div>
-
 <section id="profil">
     <div class="container">
         <h2>Tentang LEMAK Papua</h2>
