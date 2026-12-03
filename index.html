@@ -837,11 +837,20 @@ nav a {
 }
 
 nav .nav-icon {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 18px;
-    filter: none;
+    width: 20px;
+    height: 20px;
+    display: inline-block;
+    flex: 0 0 20px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+nav .nav-icon path[fill="currentColor"] {
+    fill: currentColor;
+    stroke: none;
 }
 
 nav a:hover {
@@ -917,14 +926,21 @@ nav a:hover {
     </div>
 
     <nav>
-<a href="#beranda"><span class="nav-icon">🏠</span> Beranda</a>
-<a href="#profil"><span class="nav-icon">👥</span> Profil</a>
-<a href="#visi"><span class="nav-icon">🎯</span> Visi Misi</a>
-<a href="#bidang"><span class="nav-icon">⚙️</span> Bidang Kerja</a>
-<a href="#kegiatan"><span class="nav-icon">🖼️</span> Kegiatan</a>
-<a href="#dokumenter"><span class="nav-icon">▶️</span> Dokumenter</a>
-<a href="#kemitraan"><span class="nav-icon">🤝</span> Kemitraan</a>
-<a href="#kontak"><span class="nav-icon">✉️</span> Kontak</a>
+<a href="#beranda"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9.5V21h14V9.5M9 21v-7h6v7"/></svg> Beranda</a>
+
+<a href="#profil"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2a7 7 0 0 1 14 0v2M16 3.2a4 4 0 0 1 0 7.6M19 14a5 5 0 0 1 3 5v2"/></svg> Profil</a>
+
+<a href="#visi"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/><path d="m21 3-6.5 6.5"/></svg> Visi Misi</a>
+
+<a href="#bidang"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="11" cy="18" r="2"/></svg> Bidang Kerja</a>
+
+<a href="#kegiatan"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg> Kegiatan</a>
+
+<a href="#dokumenter"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4z" fill="currentColor"/></svg> Dokumenter</a>
+
+<a href="#kemitraan"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M16 8h2a4 4 0 0 1 0 8h-4"/></svg> Kemitraan</a>
+
+<a href="#kontak"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> Kontak</a>
     </nav>
 </header>
 
