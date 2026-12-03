@@ -924,6 +924,21 @@ nav a:hover {
         top: auto !important;
     }
 }
+/* Mencegah halaman melebar ke samping pada HP */
+@media (max-width: 600px) {
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden !important;
+    }
+
+    img,
+    video,
+    iframe {
+        max-width: 100%;
+    }
+}
 </style>
 </head>
 
