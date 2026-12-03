@@ -789,7 +789,7 @@ nav a:hover {
 
 @media (max-width: 600px) {
     .brand {
-    grid-template-columns: 58px auto;
+grid-template-columns: 58px minmax(0, 1fr);
         gap: 5px 12px;
     }
 
@@ -802,12 +802,16 @@ nav a:hover {
         font-size: 23px;
         letter-spacing: 1px;
     }
-
-    .brand p {
-        font-size: 11px;
-        padding: 6px 10px;
-    }
+.brand p {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    white-space: normal;
+    font-size: 10px;
+    padding: 6px 8px;
+    line-height: 1.25;
 }
+  }
 /* ===== NAVIGASI MODERN LEMAK PAPUA ===== */
 
 nav {
