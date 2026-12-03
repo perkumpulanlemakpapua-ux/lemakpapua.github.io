@@ -866,6 +866,44 @@ nav a:hover {
         font-size: 15px;
     }
 }
+/* ===== GELOMBANG AIR BERANDA LEMAK ===== */
+
+.hero.hero-modern {
+    position: relative;
+    overflow: hidden;
+    padding-bottom: 135px;
+}
+
+.hero.hero-modern .hero-inner {
+    position: relative;
+    z-index: 2;
+}
+
+.hero.hero-modern::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 105px;
+    z-index: 1;
+    pointer-events: none;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 180' preserveAspectRatio='none'%3E%3Cpath d='M0 72 C170 12 300 50 460 88 S760 128 920 72 S1220 22 1440 68 L1440 180 L0 180 Z' fill='%2300A6E8'/%3E%3Cpath d='M0 108 C170 50 300 83 460 120 S760 153 920 108 S1220 52 1440 98 L1440 180 L0 180 Z' fill='%2365D84A'/%3E%3Cpath d='M0 143 C170 87 300 117 460 151 S760 177 920 143 S1220 92 1440 133 L1440 180 L0 180 Z' fill='%23FFFFFF'/%3E%3C/svg%3E");
+
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+@media (max-width: 768px) {
+    .hero.hero-modern {
+        padding-bottom: 100px;
+    }
+
+    .hero.hero-modern::after {
+        height: 75px;
+    }
+}
 </style>
 </head>
 
