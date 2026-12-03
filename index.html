@@ -808,6 +808,64 @@ nav a:hover {
         padding: 6px 10px;
     }
 }
+/* ===== NAVIGASI MODERN LEMAK PAPUA ===== */
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    background: rgba(2, 39, 65, 0.94);
+    padding: 10px 14px;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.20);
+}
+
+nav a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: white !important;
+    padding: 10px 14px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+nav .nav-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    filter: grayscale(1) brightness(0) invert(1);
+}
+
+nav a:hover {
+    background: #168f45;
+    color: white !important;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    nav {
+        gap: 4px;
+        padding: 8px;
+    }
+
+    nav a {
+        padding: 8px 9px;
+        font-size: 12px;
+        gap: 5px;
+    }
+
+    nav .nav-icon {
+        font-size: 15px;
+    }
+}
 </style>
 </head>
 
@@ -821,14 +879,14 @@ nav a:hover {
     </div>
 
     <nav>
-        <a href="#beranda">Beranda</a>
-        <a href="#profil">Profil</a>
-        <a href="#visi">Visi Misi</a>
-        <a href="#bidang">Bidang Kerja</a>
-        <a href="#kegiatan">Kegiatan</a>
-        <a href="#dokumenter">Dokumenter</a>
-        <a href="#kemitraan">Kemitraan</a>
-        <a href="#kontak">Kontak</a>
+<a href="#beranda"><span class="nav-icon">🏠</span> Beranda</a>
+<a href="#profil"><span class="nav-icon">👥</span> Profil</a>
+<a href="#visi"><span class="nav-icon">🎯</span> Visi Misi</a>
+<a href="#bidang"><span class="nav-icon">⚙️</span> Bidang Kerja</a>
+<a href="#kegiatan"><span class="nav-icon">🖼️</span> Kegiatan</a>
+<a href="#dokumenter"><span class="nav-icon">▶️</span> Dokumenter</a>
+<a href="#kemitraan"><span class="nav-icon">🤝</span> Kemitraan</a>
+<a href="#kontak"><span class="nav-icon">✉️</span> Kontak</a>
     </nav>
 </header>
 
