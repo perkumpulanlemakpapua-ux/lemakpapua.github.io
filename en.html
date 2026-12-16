@@ -1031,38 +1031,46 @@ nav a:hover {
     margin-bottom: 20px;
 }
 
-/* Language selector for the English page */
+/* Language selector */
 .language-switcher {
+    position: absolute;
+    top: 10px;
+    right: 5%;
     display: flex;
-    justify-content: center;
     align-items: center;
-    gap: 10px;
-    margin: 8px 0 4px;
-    position: relative;
-    z-index: 3;
-    font-size: 12px;
+    gap: 6px;
+    margin: 0;
+    z-index: 110;
+    font-size: 10px;
     font-weight: bold;
 }
+
 .language-switcher a {
     color: white;
     text-decoration: none;
-    padding: 6px 12px;
+    padding: 4px 9px;
     border: 1px solid rgba(255,255,255,0.75);
-    border-radius: 18px;
+    border-radius: 16px;
 }
+
 .language-switcher a[aria-current="page"] {
     background: #168f45;
     border-color: #168f45;
 }
+
 .language-switcher a:hover {
     background: #168f45;
     border-color: #168f45;
 }
+
 @media (max-width: 600px) {
     .language-switcher {
-        margin: 6px 0 2px;
-        font-size: 11px;
+        top: 10px;
+        right: 5%;
+        margin: 0;
+        font-size: 10px;
     }
+}
 }
 
 </style>
